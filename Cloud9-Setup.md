@@ -74,7 +74,9 @@ You can update to postgresql 9.4. At the time of writing Cloud 9 comes with 9.3.
     $ sudo vim /etc/apt/sources.list.d/pgdg.list # need to create this file and edit it
     # add this line 
     deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
-
+    #then hit <ENTER> and type
+    :wq 
+    #hit <ENTER> again (that should write the file and quit vim)
     
     $ wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
     # OK
